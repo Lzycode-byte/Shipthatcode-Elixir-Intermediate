@@ -1,0 +1,46 @@
+{
+  "course": "elixir-intermediate",
+  "language": "elixir",
+  "language_id": 57,
+  "entrypoint": "main.exs",
+  "version": 1,
+  "content_hash": "08ba4c3857633855",
+  "lessons": [
+    {
+      "slug": "patterns",
+      "tests_hash": "1720a777f726"
+    },
+    {
+      "slug": "enum-stream",
+      "tests_hash": "2ef2107d7b83"
+    },
+    {
+      "slug": "structs",
+      "tests_hash": "276ec8eaa4bf"
+    },
+    {
+      "slug": "processes",
+      "tests_hash": "31be1978081f"
+    },
+    {
+      "slug": "protocols",
+      "tests_hash": "599167d56b53"
+    },
+    {
+      "slug": "behaviours",
+      "tests_hash": "80ff53930b44"
+    },
+    {
+      "slug": "mix",
+      "tests_hash": "6dc92e3796f8"
+    },
+    {
+      "slug": "exunit",
+      "tests_hash": "a8ca7c186a7a"
+    },
+    {
+      "slug": "documentation",
+      "tests_hash": "d3a47cbeb82a"
+    }
+  ]
+}

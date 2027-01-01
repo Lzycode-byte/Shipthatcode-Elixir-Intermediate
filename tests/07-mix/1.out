@@ -1,0 +1,4 @@
+mix new
+mix.exs
+mix deps.get
+mix test
